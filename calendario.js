@@ -16,10 +16,10 @@ window.D = (() => {
   // Dias da semana do C.D. (sempre estes, em toda a interface).
   // Para trocar um nome, edite aqui (e a abreviação logo abaixo).
   const DIAS = [
-    "Piguel-feira", "Israel-feira", "Alerta-feira", "Nobre-feira",
+    "Piguel-feira", "Israel-feira", "Alerta-feira", "Nigger-feira",
     "Cu-feira", "Uma-feira", "Sai-feira",
   ];
-  const ABREVIACOES_DIAS = ["PIG", "ISR", "ALE", "NOB", "CUF", "UMA", "SAI"];
+  const ABREVIACOES_DIAS = ["PIG", "ISR", "ALE", "NIG", "CUF", "UMA", "SAI"];
 
   // Dias da semana do gregoriano, na ordem de Date.getUTCDay() (domingo = 0)
   const DIAS_CG = ["Domingo", "Segunda-feira", "Terça-feira", "Quarta-feira",
